@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-10-28T08:07:49.545Z",
+    "end": "2025-10-28T08:08:07.198Z",
+    "duration": 17653,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "fdaeb4b3-4f21-4e4f-8309-804c56aae41d",
+      "title": "",
+      "fullFile": "cypress\\e2e\\login.cy.js",
+      "file": "cypress\\e2e\\login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "4bf390fc-5e22-4df8-9fa8-400f07d255f4",
+          "title": "Login Test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "logs in with valid credentials",
+              "fullTitle": "Login Test logs in with valid credentials",
+              "timedOut": null,
+              "duration": 17595,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(LOGIN_PAGE, {\n  timeout: 120000\n});\ncy.log('Opened login page...');\ncy.get('input[name=\"userId\"]', {\n  timeout: 10000\n}).should('be.visible').type(USERNAME, {\n  delay: 200\n});\ncy.get('input[name=\"password\"]', {\n  timeout: 10000\n}).should('be.visible').type(PASSWORD, {\n  delay: 200\n});\ncy.get('button.btn.login-btn', {\n  timeout: 10000\n}).should('be.visible').click();\ncy.log('Clicked Sign In button ✅');\ncy.url({\n  timeout: 30000\n}).should('include', '/reports/main');\ncy.log('Landing on home screen ✅');",
+              "err": {},
+              "uuid": "0a761488-6aad-4a20-8c2c-da22a9fb90a9",
+              "parentUUID": "4bf390fc-5e22-4df8-9fa8-400f07d255f4",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "0a761488-6aad-4a20-8c2c-da22a9fb90a9"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 17595,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.0"
+    }
+  }
+}
